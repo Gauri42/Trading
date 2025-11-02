@@ -1,0 +1,149 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url('login.avif'); /* Background image */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Keeps background fixed */
+}
+
+/* Registration Container */
+.register-container {
+    padding: 2rem;
+    border-radius: 15px; /* More rounded corners */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4); /* Stronger shadow for depth */
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    backdrop-filter: blur(20px) saturate(150%); /* Stronger blur & saturation for glass effect */
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Light border for definition */
+    transition: transform 0.3s ease; /* Subtle pop-in effect on hover */
+}
+
+.register-container:hover {
+    transform: scale(1.02);
+}
+
+/* Heading Styles */
+.register-container h2 {
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Enhanced shadow for readability */
+    font-size: 2rem;
+}
+
+.register-container p {
+    color: #eeeeee; /* Lightened text color for better visibility */
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 0.9rem;
+    color: #ffffff;
+    margin-bottom: 0.2rem;
+    text-align: left;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3); /* Light shadow for readability */
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    padding: 0.8rem;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.5); /* Light transparent border */
+    border-radius: 8px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.3); /* Semi-transparent input background */
+    color: #ffffff;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3); /* Text shadow for readability */
+}
+
+input[type="text"]::placeholder,
+input[type="email"]::placeholder,
+input[type="password"]::placeholder {
+    color: #cccccc; /* Light placeholder color */
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #ffffff;
+    background: rgba(255, 255, 255, 0.5); /* Brighter background on focus */
+}
+
+/* Register Button */
+.register-btn {
+    padding: 0.8rem;
+    font-size: 1rem;
+    color: #ffffff;
+    background-image: linear-gradient(135deg, #008c74, #00a896); /* Gradient button */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-image 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 6px 12px rgba(0, 140, 116, 0.3); /* Slight shadow for depth */
+}
+
+.register-btn:hover {
+    background-image: linear-gradient(135deg, #007964, #009688); /* Darker gradient on hover */
+    transform: scale(1.05); /* Slight pop effect on hover */
+}
+
+/* Login Link */
+.login-link {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #ffffff;
+}
+
+.login-link a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.login-link a:hover {
+    text-decoration: none;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+    .register-container {
+        padding: 1.5rem;
+    }
+
+    .register-container h2 {
+        font-size: 1.5rem;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+        font-size: 0.9rem;
+    }
+
+    .register-btn {
+        font-size: 0.9rem;
+    }
+}

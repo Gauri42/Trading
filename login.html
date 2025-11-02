@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Trading Platform</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>Welcome Back</h2>
+        <p>Log in to your account</p>
+        
+        <form id="loginForm" action="#" method="post">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+
+            <button type="submit" class="login-btn">Login</button>
+
+            <p class="forgot-password"><a href="#">Forgot Password?</a></p>
+            <p class="register-link">Don’t have an account? <a href="register.html">Register</a></p>
+        </form>
+    </div>
+
+    <script>
+        // JavaScript for handling login form submission
+        document.getElementById("loginForm").addEventListener("submit", function(event) {
+            event.preventDefault(); // Prevent form submission
+
+            // Redirect to TradingView login page
+            window.location.href = "https://www.tradingview.com/accounts/signin/"; // TradingView Login Page URL
+        });
+    </script>
+</body>
+</html>
+
